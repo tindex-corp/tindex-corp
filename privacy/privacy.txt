@@ -1,0 +1,17 @@
+Privacy policy
+
+Tindex · Tide Swim for Wear OS
+
+On your watch
+
+Tide Swim uses the time, date, moon phase and battery percentage supplied by your watch to display the dial. These values are processed locally. The watch face does not transmit them to Tindex or share them with third parties.
+
+Storage and deletion
+
+The watch face does not keep a history of these values, require an account or use advertising or analytics services. Tindex has no watch data to delete. Removing the watch face stops its use of these values.
+
+Support and privacy requests
+
+If you email Tindex, we use your email address and message to respond. Email is handled through Gmail. We keep support correspondence only as long as needed to resolve your request, unless longer retention is required by law.
+
+For questions or to request deletion of support correspondence, contact tindex.support@gmail.com.
